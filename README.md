@@ -10,7 +10,7 @@ exactly one kernel package and nothing else. Source package `kubeos-kernel`, bin
 |---|---|
 | Kernel | `linux-image-6.12.117-kubeos` `6.12.117-1kubeos1` |
 | `uname -r` | `6.12.117-kubeos` (`CONFIG_LOCALVERSION="-kubeos"`) |
-| Where from | built by KubeOS from the upstream 6.12.117 tree with `make deb-pkg`, published to https://repo.kubeos.in |
+| Where from | built by KubeOS from Debian's 6.12.117 kernel source with `make deb-pkg`, published to https://repo.kubeos.in |
 | What it replaces | Debian's `linux-image-amd64` → `linux-image-6.12.117+deb13-amd64` from the trixie archive |
 | Pin record | [`KERNEL`](KERNEL) — package, version and sha256 of the .deb |
 
