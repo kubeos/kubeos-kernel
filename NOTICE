@@ -1,0 +1,16 @@
+KubeOS: kubeos-kernel
+Copyright 2026 KubeOS contributors
+
+The Linux kernel is GPL-2.0. This repository's packaging is GPL-2.0 as well;
+see LICENSE and debian/copyright.
+
+The linux-image-6.12.117-kubeos deb that this metapackage pins is a Debian
+Linux kernel (Debian's 6.12.117 source), modified by KubeOS for this
+distribution: CONFIG_LOCALVERSION="-kubeos", KubeOS's configuration, and the
+packaging that produces the deb. The kernel remains GPL-2.0; Debian's copyright
+and the full licence text are in the package's copyright file, installed on a
+node at /usr/share/doc/linux-image-6.12.117-kubeos/copyright.
+
+KubeOS is not affiliated with, endorsed by, or sponsored by the Debian project
+or the Linux kernel project. The name "KubeOS" identifies this distribution
+only.

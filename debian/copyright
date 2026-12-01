@@ -2,6 +2,9 @@ Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: KubeOS
 Upstream-Contact: https://kubeos.in/
 Source: https://github.com/kubeos/KubeOS-Linux
+Comment: The linux-image-6.12.117-kubeos deb is a Debian Linux kernel, modified by
+ KubeOS; it is a separate binary package and its copyright file (Debian's) is
+ installed on a node at /usr/share/doc/linux-image-6.12.117-kubeos/copyright.
 
 Files: *
 Copyright: KubeOS contributors
