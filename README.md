@@ -55,3 +55,8 @@ The kernel is **unsigned**. Debian's is signed and the ISO carries shim, so on a
 Secure Boot enabled GRUB refuses to load it. Secure Boot must be off on a KubeOS node (user
 decision 2026-11-22). Signing with a KubeOS key plus MOK enrolment would be a separate piece of
 work.
+
+## Licence
+
+The Linux kernel is GPL-2.0. This repository's packaging is GPL-2.0 as well; see
+`LICENSE` and `debian/copyright`.
